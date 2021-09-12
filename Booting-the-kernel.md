@@ -1,0 +1,1 @@
+After [failed](https://github.com/sohnryang/skeleton-os/issues/3) [attempts](https://github.com/sohnryang/skeleton-os/issues/3) of making a custom-built bootloader, skeletonOS will use generic ones such as GRUB for bootloading, and ELF file format for kernel binary.
